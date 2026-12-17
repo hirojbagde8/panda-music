@@ -1,0 +1,13 @@
+Panda Music
+Copyright (C) the Mochy Music authors and the Panda Music contributors
+
+Panda Music is based on Mochy (https://github.com/realidkroo/mochy-music),
+created by realidkroo. Mochy is itself a fork of ViviMusic, built on Metrolist.
+Every third-party project listed in the README credits keeps its own credit.
+
+Changes made in Panda Music: app name and text renamed to Panda, new
+application ID (com.panda.pandamusic), new launcher icon, and in-app updates
+pointed at github.com/hirojbagde8/panda-music.
+
+This program is free software, distributed under the GNU General Public
+License version 3. See the LICENSE file for the full text.

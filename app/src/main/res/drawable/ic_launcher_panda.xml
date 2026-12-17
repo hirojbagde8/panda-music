@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Panda Music launcher foreground: a panda with headphones. Panda Music is a fork of Mochy Music by realidkroo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M27,60 A27,29 0 0 1 81,60" android:strokeColor="#1B1D1C" android:strokeWidth="4.5" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:fillColor="#1B1D1C" android:pathData="M28,38 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z"/>
+    <path android:fillColor="#1B1D1C" android:pathData="M62,38 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M29,59 a25,22.5 0 1,0 50,0 a25,22.5 0 1,0 -50,0 Z"/>
+    <path android:fillColor="#1B1D1C" android:pathData="M27.5,52 a4.5,4.5 0 0 1 4.5,4.5 v8 a4.5,4.5 0 0 1 -9,0 v-8 a4.5,4.5 0 0 1 4.5,-4.5 Z"/>
+    <path android:fillColor="#1B1D1C" android:pathData="M80.5,52 a4.5,4.5 0 0 1 4.5,4.5 v8 a4.5,4.5 0 0 1 -9,0 v-8 a4.5,4.5 0 0 1 4.5,-4.5 Z"/>
+    <group android:rotation="30" android:pivotX="44" android:pivotY="57">
+        <path android:fillColor="#1B1D1C" android:pathData="M37.5,57 a6.5,8.5 0 1,0 13.0,0 a6.5,8.5 0 1,0 -13.0,0 Z"/>
+    </group>
+    <group android:rotation="-30" android:pivotX="64" android:pivotY="57">
+        <path android:fillColor="#1B1D1C" android:pathData="M57.5,57 a6.5,8.5 0 1,0 13.0,0 a6.5,8.5 0 1,0 -13.0,0 Z"/>
+    </group>
+    <path android:fillColor="#FFFFFF" android:pathData="M42.4,56 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M60.4,56 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z"/>
+    <path android:fillColor="#1B1D1C" android:pathData="M50.5,65.5 Q54,63.5 57.5,65.5 Q56,69 54,69 Q52,69 50.5,65.5 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#1B1D1C" android:strokeWidth="1.4" android:strokeLineCap="round" android:pathData="M54,69 L54,71.5 M50.5,72 Q52.3,73.8 54,71.5 Q55.7,73.8 57.5,72"/>
+</vector>

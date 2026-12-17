@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 76 76">
+<rect width="108" height="108" fill="#CFE9C6"/>
+<!-- headphone band -->
+<path d="M27 60 A27 29 0 0 1 81 60" fill="none" stroke="#1B1D1C" stroke-width="4.5" stroke-linecap="round"/>
+<!-- ears -->
+<circle cx="37" cy="38" r="9" fill="#1B1D1C"/>
+<circle cx="71" cy="38" r="9" fill="#1B1D1C"/>
+<!-- head -->
+<ellipse cx="54" cy="59" rx="25" ry="22.5" fill="#FFFFFF"/>
+<!-- cups -->
+<rect x="23" y="52" width="9" height="17" rx="4.5" fill="#1B1D1C"/>
+<rect x="76" y="52" width="9" height="17" rx="4.5" fill="#1B1D1C"/>
+<!-- patches -->
+<ellipse cx="44" cy="57" rx="6.5" ry="8.5" transform="rotate(30 44 57)" fill="#1B1D1C"/>
+<ellipse cx="64" cy="57" rx="6.5" ry="8.5" transform="rotate(-30 64 57)" fill="#1B1D1C"/>
+<circle cx="45" cy="56" r="2.6" fill="#FFFFFF"/>
+<circle cx="63" cy="56" r="2.6" fill="#FFFFFF"/>
+<!-- nose + mouth -->
+<path d="M50.5 65.5 Q54 63.5 57.5 65.5 Q56 69 54 69 Q52 69 50.5 65.5Z" fill="#1B1D1C"/>
+<path d="M54 69 L54 71.5 M50.5 72 Q52.3 73.8 54 71.5 Q55.7 73.8 57.5 72" fill="none" stroke="#1B1D1C" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
